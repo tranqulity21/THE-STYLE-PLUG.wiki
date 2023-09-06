@@ -9,3 +9,6 @@
 
 ### Class diagram
 ![](https://github.com/tranqulity21/THE-STYLE-PLUG/blob/main/class%20diagram%20SP.drawio.png)
+
+###Activity diagram
+![](https://github.com/tranqulity21/THE-STYLE-PLUG/blob/main/styleplug%20activity%20diagram.png)
