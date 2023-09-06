@@ -6,3 +6,6 @@
 
 ### use case diagram
 ![](https://github.com/tranqulity21/THE-STYLE-PLUG/blob/main/SPusecase.drawio.png)
+
+### Class diagram
+![](https://github.com/tranqulity21/THE-STYLE-PLUG/blob/main/class%20diagram%20SP.drawio.png)
